@@ -1,522 +1,301 @@
 {
+  "$schema": "https://mintlify.com/docs.json",
   "theme": "aspen",
   "name": "Dimensional",
-  "description": "Official documentation for Dimensional (DimOS) \u2014 the modern operating system for generalist robotics: Python-first, agent-native, and hardware-agnostic.",
   "colors": {
     "primary": "#1682a3",
     "light": "#1682a3",
     "dark": "#1682a3"
   },
-  "appearance": {
-    "default": "dark"
-  },
-  "favicon": "assets/favicon.png",
-  "seo": {
-    "metatags": {
-      "og:site_name": "Dimensional",
-      "apple-mobile-web-app-title": "Dimensional"
-    }
-  },
   "navigation": {
-    "groups": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "introduction",
-          "quickstart",
-          "workshop-quickstart",
-          "requirements",
-          "installation/ubuntu",
-          "installation/osx"
-        ]
-      },
-      {
-        "group": "Build with DimOS",
-        "pages": [
-          "usage/how-dimos-fits-together",
-          "usage/modules",
-          {
-            "group": "Streams",
-            "pages": [
-              "usage/streams/index",
-              "usage/streams/reactivex",
-              "usage/streams/storage_replay",
-              "usage/streams/temporal_alignment",
-              "usage/streams/quality_filter",
-              "usage/streams/advanced_streams"
-            ]
-          },
-          "usage/blueprints",
-          "usage/configuration",
-          "usage/cli"
-        ]
-      },
-      {
-        "group": "Agents",
-        "pages": [
-          "agents/index",
-          "agents/skills-and-mcp",
-          "agents/drive-go2-with-language",
-          "agents/add-a-skill"
-        ]
-      },
-      {
-        "group": "Capabilities",
-        "pages": [
-          {
-            "group": "Memory",
-            "pages": [
-              "capabilities/memory/index",
-              "capabilities/memory/memory2-library",
-              "capabilities/memory/record-and-replay",
-              "capabilities/memory/offline-analysis",
-              {
-                "group": "memory2 in depth",
-                "pages": [
-                  "capabilities/memory/reference/architecture",
-                  "capabilities/memory/reference/streaming",
-                  "capabilities/memory/reference/embeddings"
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Navigation",
-            "pages": [
-              "capabilities/navigation/index",
-              "capabilities/navigation/using-navigation",
-              "capabilities/navigation/relocalization",
-              "capabilities/navigation/deep_dive"
-            ]
-          },
-          {
-            "group": "Manipulation",
-            "pages": [
-              "capabilities/manipulation/index",
-              "capabilities/manipulation/collect-and-train"
-            ]
-          },
-          {
-            "group": "Perception",
-            "pages": [
-              "capabilities/perception/index"
-            ]
-          },
-          {
-            "group": "Teleoperation",
-            "pages": [
-              "capabilities/teleoperation/hosted",
-              "capabilities/teleoperation/vr-teleoperation"
-            ]
-          }
-        ]
-      },
-      {
-        "group": "Platforms",
-        "pages": [
-          {
-            "group": "Unitree Go2",
-            "pages": [
-              "platforms/quadruped/go2/index",
-              "platforms/quadruped/go2/setup",
-              "platforms/quadruped/go2/simulation"
-            ]
-          },
-          {
-            "group": "Humanoid",
-            "pages": [
-              "platforms/humanoid/g1/index"
-            ]
-          },
-          {
-            "group": "Arms",
-            "pages": [
-              "platforms/arms/a1z",
-              "platforms/arms/a750",
-              "platforms/arms/openarm",
-              "platforms/arms/adding_a_custom_arm"
-            ]
-          }
-        ]
-      },
-      {
-        "group": "Going deeper",
-        "pages": [
-          "usage/transports/index",
-          "usage/transports/dds",
-          "usage/transforms",
-          "usage/visualization",
-          "usage/native_modules",
-          "usage/tool_streams",
-          "usage/camera_calibration",
-          "usage/python-api",
-          "usage/lcm"
-        ]
-      },
-      {
-        "group": "Contribute",
-        "pages": [
-          "development/conventions",
-          "development/testing",
-          "development/grid_testing",
-          "development/docker",
-          "development/large_file_management",
-          "development/profiling_dimos",
-          "development/releasing",
-          "development/writing_docs"
-        ]
-      }
+    "pages": [
+      "moved"
     ]
-  },
-  "logo": {
-    "light": "/assets/dimensional-logo-master-transparent.png",
-    "dark": "/assets/dimensional-logo-master-transparent.png"
-  },
-  "navbar": {
-    "links": [
-      {
-        "type": "github",
-        "href": "https://github.com/dimensionalOS/dimos"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Get started",
-      "href": "https://dimensionalos.com/prototype"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
-  },
-  "footer": {
-    "socials": {
-      "github": "https://github.com/dimensionalOS/dimos",
-      "x": "https://x.com/dimensionalos",
-      "discord": "https://discord.gg/dimos",
-      "website": "https://dimensional.org/prototype"
-    }
   },
   "redirects": [
     {
-      "source": "/docs/introduction.md",
-      "destination": "/introduction"
+      "source": "/",
+      "destination": "https://docs.dimensional.org/"
     },
     {
-      "source": "/docs/quickstart.md",
-      "destination": "/quickstart"
+      "source": "/moved",
+      "destination": "https://docs.dimensional.org/"
     },
     {
-      "source": "/docs/requirements.md",
-      "destination": "/requirements"
+      "source": "/agents",
+      "destination": "https://docs.dimensional.org/capabilities/agents/"
     },
     {
-      "source": "/docs/installation/ubuntu.md",
-      "destination": "/installation/ubuntu"
+      "source": "/agents/add-a-skill",
+      "destination": "https://docs.dimensional.org/capabilities/agents/"
     },
     {
-      "source": "/docs/installation/osx.md",
-      "destination": "/installation/osx"
+      "source": "/agents/drive-go2-with-language",
+      "destination": "https://docs.dimensional.org/capabilities/agents/"
     },
     {
-      "source": "/docs/usage/index.md",
-      "destination": "/usage/index"
+      "source": "/agents/skills-and-mcp",
+      "destination": "https://docs.dimensional.org/capabilities/agents/"
     },
     {
-      "source": "/docs/usage",
-      "destination": "/usage/index"
+      "source": "/capabilities/manipulation",
+      "destination": "https://docs.dimensional.org/capabilities/manipulation/"
     },
     {
-      "source": "/docs/usage/modules.md",
-      "destination": "/usage/modules"
+      "source": "/capabilities/manipulation/collect-and-train",
+      "destination": "https://docs.dimensional.org/capabilities/manipulation/imitation-learning/"
     },
     {
-      "source": "/docs/usage/blueprints.md",
-      "destination": "/usage/blueprints"
+      "source": "/capabilities/memory",
+      "destination": "https://docs.dimensional.org/capabilities/memory/"
     },
     {
-      "source": "/docs/usage/configuration.md",
-      "destination": "/usage/configuration"
+      "source": "/capabilities/memory/memory2-library",
+      "destination": "https://docs.dimensional.org/capabilities/memory/"
     },
     {
-      "source": "/docs/usage/lcm.md",
-      "destination": "/usage/lcm"
+      "source": "/capabilities/memory/offline-analysis",
+      "destination": "https://docs.dimensional.org/capabilities/memory/"
     },
     {
-      "source": "/docs/usage/transforms.md",
-      "destination": "/usage/transforms"
+      "source": "/capabilities/memory/record-and-replay",
+      "destination": "https://docs.dimensional.org/usage/recording/"
     },
     {
-      "source": "/docs/usage/visualization.md",
-      "destination": "/usage/visualization"
+      "source": "/capabilities/memory/reference/architecture",
+      "destination": "https://docs.dimensional.org/capabilities/memory/"
     },
     {
-      "source": "/docs/usage/cli.md",
-      "destination": "/usage/cli"
+      "source": "/capabilities/memory/reference/embeddings",
+      "destination": "https://docs.dimensional.org/capabilities/memory/"
     },
     {
-      "source": "/docs/usage/python-api.md",
-      "destination": "/usage/python-api"
+      "source": "/capabilities/memory/reference/streaming",
+      "destination": "https://docs.dimensional.org/capabilities/memory/"
     },
     {
-      "source": "/docs/usage/camera_calibration.md",
-      "destination": "/usage/camera_calibration"
+      "source": "/capabilities/navigation",
+      "destination": "https://docs.dimensional.org/capabilities/navigation/"
     },
     {
-      "source": "/docs/usage/native_modules.md",
-      "destination": "/usage/native_modules"
+      "source": "/capabilities/navigation/deep_dive",
+      "destination": "https://docs.dimensional.org/capabilities/navigation/deep_dive/"
     },
     {
-      "source": "/docs/usage/tool_streams.md",
-      "destination": "/usage/tool_streams"
+      "source": "/capabilities/navigation/relocalization",
+      "destination": "https://docs.dimensional.org/capabilities/navigation/"
     },
     {
-      "source": "/docs/usage/data_streams/index.md",
-      "destination": "/usage/data_streams/index"
+      "source": "/capabilities/navigation/using-navigation",
+      "destination": "https://docs.dimensional.org/capabilities/navigation/"
     },
     {
-      "source": "/docs/usage/data_streams",
-      "destination": "/usage/data_streams/index"
+      "source": "/capabilities/perception",
+      "destination": "https://docs.dimensional.org/capabilities/perception/"
     },
     {
-      "source": "/docs/usage/data_streams/advanced_streams.md",
-      "destination": "/usage/data_streams/advanced_streams"
+      "source": "/capabilities/teleoperation/hosted",
+      "destination": "https://docs.dimensional.org/capabilities/teleoperation/hosted/"
     },
     {
-      "source": "/docs/usage/data_streams/quality_filter.md",
-      "destination": "/usage/data_streams/quality_filter"
+      "source": "/capabilities/teleoperation/vr-teleoperation",
+      "destination": "https://docs.dimensional.org/capabilities/teleoperation/hosted/"
     },
     {
-      "source": "/docs/usage/data_streams/reactivex.md",
-      "destination": "/usage/data_streams/reactivex"
+      "source": "/development/conventions",
+      "destination": "https://docs.dimensional.org/development/conventions/"
     },
     {
-      "source": "/docs/usage/data_streams/storage_replay.md",
-      "destination": "/usage/data_streams/storage_replay"
+      "source": "/development/docker",
+      "destination": "https://docs.dimensional.org/development/docker/"
     },
     {
-      "source": "/docs/usage/data_streams/temporal_alignment.md",
-      "destination": "/usage/data_streams/temporal_alignment"
+      "source": "/development/grid_testing",
+      "destination": "https://docs.dimensional.org/development/grid_testing/"
     },
     {
-      "source": "/docs/usage/sensor_streams/index.md",
-      "destination": "/usage/sensor_streams/index"
+      "source": "/development/large_file_management",
+      "destination": "https://docs.dimensional.org/development/large_file_management/"
     },
     {
-      "source": "/docs/usage/sensor_streams",
-      "destination": "/usage/sensor_streams/index"
+      "source": "/development/profiling_dimos",
+      "destination": "https://docs.dimensional.org/development/profiling_dimos/"
     },
     {
-      "source": "/docs/usage/sensor_streams/advanced_streams.md",
-      "destination": "/usage/sensor_streams/advanced_streams"
+      "source": "/development/releasing",
+      "destination": "https://docs.dimensional.org/development/releasing/"
     },
     {
-      "source": "/docs/usage/sensor_streams/quality_filter.md",
-      "destination": "/usage/sensor_streams/quality_filter"
+      "source": "/development/testing",
+      "destination": "https://docs.dimensional.org/development/testing/"
     },
     {
-      "source": "/docs/usage/sensor_streams/reactivex.md",
-      "destination": "/usage/sensor_streams/reactivex"
+      "source": "/development/writing_docs",
+      "destination": "https://docs.dimensional.org/development/writing_docs/"
     },
     {
-      "source": "/docs/usage/sensor_streams/storage_replay.md",
-      "destination": "/usage/sensor_streams/storage_replay"
+      "source": "/installation/osx",
+      "destination": "https://docs.dimensional.org/installation/osx/"
     },
     {
-      "source": "/docs/usage/sensor_streams/temporal_alignment.md",
-      "destination": "/usage/sensor_streams/temporal_alignment"
+      "source": "/installation/ubuntu",
+      "destination": "https://docs.dimensional.org/installation/ubuntu/"
     },
     {
-      "source": "/docs/usage/transports/index.md",
-      "destination": "/usage/transports/index"
+      "source": "/introduction",
+      "destination": "https://docs.dimensional.org/"
     },
     {
-      "source": "/docs/usage/transports",
-      "destination": "/usage/transports/index"
+      "source": "/platforms/arms/a1z",
+      "destination": "https://docs.dimensional.org/capabilities/manipulation/a1z/"
     },
     {
-      "source": "/docs/usage/transports/dds.md",
-      "destination": "/usage/transports/dds"
+      "source": "/platforms/arms/a750",
+      "destination": "https://docs.dimensional.org/capabilities/manipulation/a750/"
     },
     {
-      "source": "/docs/coding-agents/index.md",
-      "destination": "/coding-agents/index"
+      "source": "/platforms/arms/adding_a_custom_arm",
+      "destination": "https://docs.dimensional.org/capabilities/manipulation/adding_a_custom_arm/"
     },
     {
-      "source": "/docs/coding-agents",
-      "destination": "/coding-agents/index"
+      "source": "/platforms/arms/openarm",
+      "destination": "https://docs.dimensional.org/capabilities/manipulation/openarm_integration/"
     },
     {
-      "source": "/docs/coding-agents/style.md",
-      "destination": "/coding-agents/style"
+      "source": "/platforms/humanoid/g1",
+      "destination": "https://docs.dimensional.org/platforms/humanoid/g1/"
     },
     {
-      "source": "/docs/coding-agents/code-quality-rules.md",
-      "destination": "/coding-agents/code-quality-rules"
+      "source": "/platforms/quadruped/go2",
+      "destination": "https://docs.dimensional.org/platforms/quadruped/go2/"
     },
     {
-      "source": "/docs/coding-agents/testing.md",
-      "destination": "/coding-agents/testing"
+      "source": "/platforms/quadruped/go2/setup",
+      "destination": "https://docs.dimensional.org/platforms/quadruped/go2/setup/"
     },
     {
-      "source": "/docs/coding-agents/worktrees.md",
-      "destination": "/coding-agents/worktrees"
+      "source": "/platforms/quadruped/go2/simulation",
+      "destination": "https://docs.dimensional.org/platforms/quadruped/go2/simulation/"
     },
     {
-      "source": "/docs/coding-agents/docs/index.md",
-      "destination": "/coding-agents/docs/index"
+      "source": "/quickstart",
+      "destination": "https://docs.dimensional.org/quickstart/"
     },
     {
-      "source": "/docs/coding-agents/docs",
-      "destination": "/coding-agents/docs/index"
+      "source": "/requirements",
+      "destination": "https://docs.dimensional.org/requirements/"
     },
     {
-      "source": "/docs/coding-agents/docs/codeblocks.md",
-      "destination": "/coding-agents/docs/codeblocks"
+      "source": "/usage/blueprints",
+      "destination": "https://docs.dimensional.org/usage/blueprints/"
     },
     {
-      "source": "/docs/coding-agents/docs/doclinks.md",
-      "destination": "/coding-agents/docs/doclinks"
+      "source": "/usage/camera_calibration",
+      "destination": "https://docs.dimensional.org/usage/camera_calibration/"
     },
     {
-      "source": "/docs/capabilities/agents/index.md",
-      "destination": "/capabilities/agents/index"
+      "source": "/usage/cli",
+      "destination": "https://docs.dimensional.org/usage/cli/"
     },
     {
-      "source": "/docs/capabilities/agents",
-      "destination": "/capabilities/agents/index"
+      "source": "/usage/configuration",
+      "destination": "https://docs.dimensional.org/usage/configuration/"
     },
     {
-      "source": "/docs/capabilities/manipulation/index.md",
-      "destination": "/capabilities/manipulation/index"
+      "source": "/usage/how-dimos-fits-together",
+      "destination": "https://docs.dimensional.org/usage/"
     },
     {
-      "source": "/docs/capabilities/manipulation",
-      "destination": "/capabilities/manipulation/index"
+      "source": "/usage/lcm",
+      "destination": "https://docs.dimensional.org/usage/lcm/"
     },
     {
-      "source": "/docs/capabilities/manipulation/adding_a_custom_arm.md",
-      "destination": "/platforms/arms/adding_a_custom_arm"
+      "source": "/usage/modules",
+      "destination": "https://docs.dimensional.org/usage/modules/"
     },
     {
-      "source": "/docs/capabilities/manipulation/openarm_integration.md",
-      "destination": "/capabilities/manipulation/openarm_integration"
+      "source": "/usage/native_modules",
+      "destination": "https://docs.dimensional.org/usage/native_modules/"
     },
     {
-      "source": "/docs/capabilities/manipulation/a750.md",
-      "destination": "/capabilities/manipulation/a750"
+      "source": "/usage/python-api",
+      "destination": "https://docs.dimensional.org/usage/python-api/"
     },
     {
-      "source": "/docs/capabilities/memory/index.md",
-      "destination": "/capabilities/memory/index"
+      "source": "/usage/streams",
+      "destination": "https://docs.dimensional.org/usage/data_streams/"
     },
     {
-      "source": "/docs/capabilities/memory",
-      "destination": "/capabilities/memory/index"
+      "source": "/usage/streams/advanced_streams",
+      "destination": "https://docs.dimensional.org/usage/data_streams/advanced_streams/"
     },
     {
-      "source": "/docs/capabilities/memory/algo_comparison.md",
-      "destination": "/capabilities/memory/algo_comparison"
+      "source": "/usage/streams/quality_filter",
+      "destination": "https://docs.dimensional.org/usage/data_streams/quality_filter/"
     },
     {
-      "source": "/docs/capabilities/memory/plot.md",
-      "destination": "/capabilities/memory/plot"
+      "source": "/usage/streams/reactivex",
+      "destination": "https://docs.dimensional.org/usage/data_streams/reactivex/"
     },
     {
-      "source": "/docs/capabilities/navigation/index.md",
-      "destination": "/capabilities/navigation/index"
+      "source": "/usage/streams/storage_replay",
+      "destination": "https://docs.dimensional.org/usage/data_streams/storage_replay/"
     },
     {
-      "source": "/docs/capabilities/navigation",
-      "destination": "/capabilities/navigation/index"
+      "source": "/usage/streams/temporal_alignment",
+      "destination": "https://docs.dimensional.org/usage/data_streams/temporal_alignment/"
     },
     {
-      "source": "/docs/capabilities/navigation/deep_dive.md",
-      "destination": "/capabilities/navigation/deep_dive"
+      "source": "/usage/tool_streams",
+      "destination": "https://docs.dimensional.org/usage/tool_streams/"
     },
     {
-      "source": "/docs/capabilities/navigation/relocalization.md",
-      "destination": "/capabilities/navigation/relocalization"
+      "source": "/usage/transforms",
+      "destination": "https://docs.dimensional.org/usage/transforms/"
     },
     {
-      "source": "/docs/capabilities/perception/index.md",
-      "destination": "/capabilities/perception/index"
+      "source": "/usage/transports",
+      "destination": "https://docs.dimensional.org/usage/transports/"
     },
     {
-      "source": "/docs/capabilities/perception",
-      "destination": "/capabilities/perception/index"
+      "source": "/usage/transports/dds",
+      "destination": "https://docs.dimensional.org/usage/transports/dds/"
     },
     {
-      "source": "/docs/capabilities/teleoperation/hosted.md",
-      "destination": "/capabilities/teleoperation/hosted"
+      "source": "/usage/visualization",
+      "destination": "https://docs.dimensional.org/usage/visualization/"
     },
     {
-      "source": "/docs/platforms/quadruped/go2/index.md",
-      "destination": "/platforms/quadruped/go2/index"
+      "source": "/workshop-quickstart",
+      "destination": "https://docs.dimensional.org/quickstart/"
     },
     {
-      "source": "/docs/platforms/quadruped/go2",
-      "destination": "/platforms/quadruped/go2/index"
+      "source": "/agents/:slug*",
+      "destination": "https://docs.dimensional.org/capabilities/agents/"
     },
     {
-      "source": "/docs/platforms/quadruped/go2/setup.md",
-      "destination": "/platforms/quadruped/go2/setup"
+      "source": "/platforms/arms/:slug*",
+      "destination": "https://docs.dimensional.org/capabilities/manipulation/:slug*"
     },
     {
-      "source": "/docs/platforms/quadruped/go2/simulation.md",
-      "destination": "/platforms/quadruped/go2/simulation"
+      "source": "/capabilities/memory/reference/:slug*",
+      "destination": "https://docs.dimensional.org/capabilities/memory/"
     },
     {
-      "source": "/docs/platforms/humanoid/g1/index.md",
-      "destination": "/platforms/humanoid/g1/index"
+      "source": "/usage/streams/:slug*",
+      "destination": "https://docs.dimensional.org/usage/data_streams/:slug*"
     },
     {
-      "source": "/docs/platforms/humanoid/g1",
-      "destination": "/platforms/humanoid/g1/index"
+      "source": "/usage/sensor_streams/:slug*",
+      "destination": "https://docs.dimensional.org/usage/data_streams/:slug*"
     },
     {
-      "source": "/docs/development/conventions.md",
-      "destination": "/development/conventions"
+      "source": "/usage/data_streams/:slug*",
+      "destination": "https://docs.dimensional.org/usage/data_streams/:slug*"
     },
     {
-      "source": "/docs/development/testing.md",
-      "destination": "/development/testing"
-    },
-    {
-      "source": "/docs/development/docker.md",
-      "destination": "/development/docker"
-    },
-    {
-      "source": "/docs/development/grid_testing.md",
-      "destination": "/development/grid_testing"
-    },
-    {
-      "source": "/docs/development/large_file_management.md",
-      "destination": "/development/large_file_management"
-    },
-    {
-      "source": "/docs/development/profiling_dimos.md",
-      "destination": "/development/profiling_dimos"
-    },
-    {
-      "source": "/docs/development/releasing.md",
-      "destination": "/development/releasing"
-    },
-    {
-      "source": "/docs/development/writing_docs.md",
-      "destination": "/development/writing_docs"
-    },
-    {
-      "source": "/AGENTS.md",
-      "destination": "https://github.com/dimensionalOS/dimos/blob/main/AGENTS.md"
+      "source": "/docs/:slug*",
+      "destination": "https://docs.dimensional.org/:slug*"
     },
     {
       "source": "/dimos/:slug*",
@@ -543,56 +322,8 @@
       "destination": "https://github.com/dimensionalOS/dimos/blob/main/bin/:slug*"
     },
     {
-      "source": "/docs/:slug*",
-      "destination": "/:slug*"
-    },
-    {
-      "source": "/usage/sensor_streams/:slug*",
-      "destination": "/usage/streams/:slug*"
-    },
-    {
-      "source": "/usage/data_streams/:slug*",
-      "destination": "/usage/streams/:slug*"
-    },
-    {
-      "source": "/capabilities/memory/algo_comparison",
-      "destination": "/capabilities/memory"
-    },
-    {
-      "source": "/capabilities/memory/plot",
-      "destination": "/capabilities/memory/offline-analysis"
-    },
-    {
-      "source": "/capabilities/manipulation/a750",
-      "destination": "/platforms/arms/a750"
-    },
-    {
-      "source": "/capabilities/manipulation/openarm_integration",
-      "destination": "/platforms/arms/openarm"
-    },
-    {
-      "source": "/capabilities/agents",
-      "destination": "/agents"
-    },
-    {
-      "source": "/usage",
-      "destination": "/usage/how-dimos-fits-together"
-    },
-    {
-      "source": "/capabilities/manipulation/adding_a_custom_arm",
-      "destination": "/platforms/arms/adding_a_custom_arm"
-    },
-    {
-      "source": "/capabilities/manipulation/vr-teleoperation",
-      "destination": "/capabilities/teleoperation/vr-teleoperation"
-    },
-    {
-      "source": "/capabilities/memory/reference/intro",
-      "destination": "/capabilities/memory/memory2-library"
-    },
-    {
-      "source": "/hackmit-quickstart",
-      "destination": "/workshop-quickstart"
+      "source": "/:slug*",
+      "destination": "https://docs.dimensional.org/:slug*"
     }
   ]
 }

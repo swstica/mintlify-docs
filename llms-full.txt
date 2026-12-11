@@ -1,0 +1,5 @@
+# Dimensional documentation
+
+The dimOS documentation has moved to https://docs.dimensional.org/.
+
+Documentation index: https://docs.dimensional.org/llms.txt
